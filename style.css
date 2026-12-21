@@ -107,9 +107,9 @@ h1, h2, blockquote, .logo { font-family: var(--serif); font-weight: 700; }
 .form .agree { font-weight: 400; font-size: 16px; color: var(--soft); }
 .form .btn { width: 100%; }
 
-.naver-btn { display: block; text-align: center; margin: 0 0 16px; padding: 16px; background: #03c75a; color: #fff; font-weight: 700; border-radius: 4px; }
-.naver-btn:hover { filter: brightness(.93); }
-.map-frame { display: block; width: 100%; height: 380px; border: 1px solid var(--line); margin-bottom: 80px; }
+.map-wrap { margin-bottom: 80px; border: 1px solid var(--line); }
+.map-wrap .root_daum_roughmap { width: 100% !important; }
+.map-wrap .root_daum_roughmap .wrap_map { height: 380px !important; }
 
 /* ===== 바닥글 ===== */
 .footer { background: var(--ink); color: #cdbfae; padding: 40px 0; font-size: 15px; }

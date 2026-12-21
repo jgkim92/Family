@@ -24,6 +24,21 @@ function showTab() {
   nav.classList.remove("open");
   menuBtn.setAttribute("aria-expanded", "false");
   window.scrollTo(0, 0);
+  if (tab === "map") drawMap();
+}
+
+// ===== 카카오맵 (카카오맵 '지도퍼가기'에서 받은 값) =====
+// 숨긴 탭에서는 지도가 제대로 안 그려져서, 오시는길 탭을 처음 열 때 그립니다.
+let mapDrawn = false;
+function drawMap() {
+  if (mapDrawn || !window.daum || !daum.roughmap) return;
+  mapDrawn = true;
+  new daum.roughmap.Lander({
+    "timestamp": "1797840238991",
+    "key": "748m52pxzhk",
+    "mapWidth": "640",
+    "mapHeight": "380"
+  }).render();
 }
 window.addEventListener("hashchange", showTab);
 showTab();
