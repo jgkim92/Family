@@ -31,7 +31,9 @@ function showTab() {
 // 숨긴 탭에서는 지도가 제대로 안 그려져서, 오시는길 탭을 처음 열 때 그립니다.
 let mapDrawn = false;
 function drawMap() {
-  if (mapDrawn || !window.daum || !daum.roughmap) return;
+  if (mapDrawn) return;
+  // 카카오 스크립트가 아직 안 왔으면 잠시 뒤 다시 시도
+  if (!window.daum || !daum.roughmap || !daum.roughmap.Lander) { setTimeout(drawMap, 300); return; }
   mapDrawn = true;
   new daum.roughmap.Lander({
     "timestamp": "1797840238991",
