@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OO재가노인복지센터 (샘플)</title>
+<meta name="description" content="OO재가노인복지센터 샘플 홈페이지입니다.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== 상단 머리말 ===== -->
+<header class="header">
+  <div class="wrap header-inner">
+    <a href="#home" class="logo" aria-label="처음 화면으로">
+      <span class="logo-mark">☀</span>
+      <span class="logo-text">OO재가노인복지센터<small>SAMPLE</small></span>
+    </a>
+    <button class="menu-btn" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="#intro">센터소개</a>
+      <a href="#service">방문요양</a>
+      <a href="#gallery">포토앨범</a>
+      <a href="#contact">문의상담</a>
+      <a href="#map">오시는길</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== 처음 화면 (home) ===== -->
+<section class="tab" id="tab-home">
+  <div class="hero">
+    <div class="slide active" style="background-image:url(images/hero1.svg)">
+      <div class="slide-text"><h1>어르신의 하루를<br>집에서 편안하게</h1><p>TEST 문구입니다. 센터의 대표 문장이 들어갈 자리예요.</p></div>
+    </div>
+    <div class="slide" style="background-image:url(images/hero2.svg)">
+      <div class="slide-text"><h1>가족처럼 따뜻한<br>방문요양 서비스</h1><p>TEST 문구입니다. 두 번째 배너 문장이에요.</p></div>
+    </div>
+    <div class="slide" style="background-image:url(images/hero3.svg)">
+      <div class="slide-text"><h1>장기요양등급<br>상담부터 도와드려요</h1><p>TEST 문구입니다. 세 번째 배너 문장이에요.</p></div>
+    </div>
+    <div class="dots"></div>
+  </div>
+
+  <div class="wrap">
+    <div class="quick">
+      <a href="#intro" class="quick-item"><span>🏠</span>센터소개</a>
+      <a href="#service" class="quick-item"><span>🤝</span>방문요양</a>
+      <a href="#gallery" class="quick-item"><span>📷</span>포토앨범</a>
+      <a href="#contact" class="quick-item"><span>💬</span>문의상담</a>
+    </div>
+
+    <h2 class="title">이런 도움을 드려요</h2>
+    <div class="cards">
+      <div class="card"><div class="card-icon">🍚</div><h3>식사·가사 지원</h3><p>TEST 설명. 식사 준비, 청소, 세탁 등 일상생활을 도와드립니다.</p></div>
+      <div class="card"><div class="card-icon">🛁</div><h3>신체 활동 지원</h3><p>TEST 설명. 세면, 목욕, 옷 갈아입기, 이동을 도와드립니다.</p></div>
+      <div class="card"><div class="card-icon">🚶</div><h3>외출 동행</h3><p>TEST 설명. 병원·관공서 방문 등 외출에 함께합니다.</p></div>
+      <div class="card"><div class="card-icon">💛</div><h3>정서 지원</h3><p>TEST 설명. 말벗, 안부 확인으로 외로움을 덜어드립니다.</p></div>
+    </div>
+
+    <h2 class="title">자주 묻는 질문</h2>
+    <div class="faq">
+      <details><summary>방문요양은 누가 받을 수 있나요?</summary><p>TEST 답변. 장기요양등급(1~5등급)을 받은 어르신이 이용하실 수 있습니다.</p></details>
+      <details><summary>등급이 없는데 어떻게 하나요?</summary><p>TEST 답변. 국민건강보험공단 신청 절차부터 센터에서 안내해 드립니다.</p></details>
+      <details><summary>비용은 얼마인가요?</summary><p>TEST 답변. 등급과 이용 시간에 따라 다르며, 상담 시 자세히 안내해 드립니다.</p></details>
+    </div>
+
+    <a href="tel:010-0000-0000" class="call-banner">
+      <span>상담 전화</span><strong>010-0000-0000</strong><em>평일 09:00 ~ 18:00 (TEST)</em>
+    </a>
+  </div>
+</section>
+
+<!-- ===== 센터소개 ===== -->
+<section class="tab" id="tab-intro" hidden>
+  <div class="page-head"><h1>센터소개</h1><p>TEST · 센터를 소개합니다</p></div>
+  <div class="wrap">
+    <div class="split">
+      <img src="images/intro.svg" alt="센터 사진 (테스트 이미지)">
+      <div>
+        <h2>인사말</h2>
+        <p>TEST 인사말입니다. 안녕하세요, OO재가노인복지센터입니다. 어르신이 살던 곳에서 편안하게 생활하실 수 있도록 정성껏 돕겠습니다.</p>
+        <p>TEST 문장. 이곳에 센터장님의 인사말이 들어갑니다.</p>
+        <p class="sign">센터장 OOO (TEST)</p>
+      </div>
+    </div>
+    <h2 class="title">센터 현황</h2>
+    <table class="info">
+      <tr><th>센터명</th><td>OO재가노인복지센터 (TEST)</td></tr>
+      <tr><th>설립</th><td>20XX년 (TEST)</td></tr>
+      <tr><th>서비스</th><td>방문요양 (TEST)</td></tr>
+      <tr><th>운영 시간</th><td>평일 09:00 ~ 18:00 (TEST)</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ===== 방문요양 ===== -->
+<section class="tab" id="tab-service" hidden>
+  <div class="page-head"><h1>방문요양</h1><p>TEST · 서비스 안내</p></div>
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h2>방문요양이란?</h2>
+        <p>TEST 설명. 요양보호사가 어르신 댁을 방문해 신체활동과 가사활동을 지원하는 서비스입니다.</p>
+      </div>
+      <img src="images/care.svg" alt="서비스 사진 (테스트 이미지)">
+    </div>
+    <h2 class="title">이용 절차</h2>
+    <ol class="steps">
+      <li><b>1</b>상담 신청<small>전화·문의</small></li>
+      <li><b>2</b>등급 신청<small>건강보험공단</small></li>
+      <li><b>3</b>계약<small>방문 상담</small></li>
+      <li><b>4</b>서비스 시작<small>요양보호사 방문</small></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== 포토앨범 ===== -->
+<section class="tab" id="tab-gallery" hidden>
+  <div class="page-head"><h1>포토앨범</h1><p>TEST · 센터의 활동 모습</p></div>
+  <div class="wrap">
+    <div class="gallery" id="gallery-list"></div>
+  </div>
+</section>
+
+<!-- ===== 문의상담 ===== -->
+<section class="tab" id="tab-contact" hidden>
+  <div class="page-head"><h1>문의상담</h1><p>TEST · 편하게 문의하세요</p></div>
+  <div class="wrap narrow">
+    <div class="contact-ways">
+      <a href="tel:010-0000-0000">📞 전화 상담<br><b>010-0000-0000</b></a>
+      <a href="sms:010-0000-0000">✉️ 문자 상담<br><b>문자 보내기</b></a>
+      <a href="#" onclick="alert('샘플입니다. 카카오톡 채널 주소가 들어갈 자리예요.');return false;">💬 카카오톡<br><b>채널 상담</b></a>
+    </div>
+    <form class="form" onsubmit="alert('샘플입니다. 실제로는 문의 내용이 센터 메일로 전송됩니다.');return false;">
+      <label>성함<input type="text" required placeholder="홍길동"></label>
+      <label>연락처<input type="tel" required placeholder="010-0000-0000"></label>
+      <label>문의 내용<textarea rows="5" required placeholder="궁금하신 내용을 적어 주세요."></textarea></label>
+      <label class="agree"><input type="checkbox" required> 개인정보 수집·이용에 동의합니다. (TEST)</label>
+      <button type="submit">문의 보내기</button>
+    </form>
+  </div>
+</section>
+
+<!-- ===== 오시는길 ===== -->
+<section class="tab" id="tab-map" hidden>
+  <div class="page-head"><h1>오시는길</h1><p>TEST · 센터 위치</p></div>
+  <div class="wrap">
+    <div class="map-box">🗺️ 지도 자리 (TEST)<br><small>실제로는 네이버·카카오 지도가 들어갑니다</small></div>
+    <table class="info">
+      <tr><th>주소</th><td>OO시 OO구 OO로 00, 0층 (TEST)</td></tr>
+      <tr><th>전화</th><td><a href="tel:010-0000-0000">010-0000-0000</a> (TEST)</td></tr>
+      <tr><th>버스</th><td>OO정류장 하차 후 도보 5분 (TEST)</td></tr>
+      <tr><th>주차</th><td>건물 내 주차 가능 (TEST)</td></tr>
+    </table>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== 바닥글 ===== -->
+<footer class="footer">
+  <div class="wrap">
+    <p><b>OO재가노인복지센터</b> (샘플 홈페이지)</p>
+    <p>대표 OOO · 전화 010-0000-0000 · 주소 OO시 OO구 OO로 00 (모두 TEST)</p>
+    <p class="copy">© OO재가노인복지센터</p>
+  </div>
+</footer>
+
+<!-- ===== 휴대폰 하단 고정 버튼 ===== -->
+<div class="bottom-bar">
+  <a href="tel:010-0000-0000">📞<span>전화</span></a>
+  <a href="sms:010-0000-0000">✉️<span>문자</span></a>
+  <a href="#" onclick="alert('샘플입니다. 카카오톡 채널 주소가 들어갈 자리예요.');return false;">💬<span>카톡</span></a>
+  <a href="#map">📍<span>오시는길</span></a>
+</div>
+
+<!-- 사진 크게 보기 -->
+<div class="lightbox" hidden><img alt=""><button aria-label="닫기">✕</button></div>
+
+<script src="script.js"></script>
+</body>
+</html>
